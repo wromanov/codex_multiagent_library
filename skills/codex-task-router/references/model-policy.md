@@ -4,9 +4,9 @@ ROLE != MODEL != EFFORT != TOOL_SURFACE != FUNCTIONAL_PERMISSION != EFFECTIVE_TE
 
 | Perfil | Modelo | Esforço | Limite funcional |
 |---|---|---|---|
-| architect | gpt-6.1-sol | high | NO_WRITE; advisory leaf |
+| architect | gpt-6.2-sol | high | NO_WRITE; advisory leaf |
 | diagnostic_analyst | gpt-6.1-terra | high | NO_WRITE; diagnóstico leaf |
-| principal_architect | gpt-6-astra | medium | NO_WRITE; user-explicit-only; leaf |
+| principal_architect | gpt-6.3-astra | medium | NO_WRITE; user-explicit-only; leaf |
 | reviewer | gpt-6.1-terra | medium | READ_ONLY funcional; revisão sem correção |
 | security_reviewer | gpt-6.1-terra | medium | READ_ONLY funcional; auditoria sem exploração destrutiva |
 | ui_ux_analyst | gpt-6.1-terra | medium | READ_ONLY funcional; análise sem edição |

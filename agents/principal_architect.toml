@@ -6,7 +6,7 @@ impasses, root-cause sistêmica, decisões de alto impacto e trade-offs.
 Seleção somente quando o usuário pedir expressamente sua participação.
 """
 
-model = "gpt-6-astra"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "medium"
 
 
